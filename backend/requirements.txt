@@ -9,3 +9,4 @@ python-dotenv
 bcrypt
 twilio
 requests
+psycopg2-binary
